@@ -1,0 +1,135 @@
+Html
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Panier - Drone Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1> Mon Panier</h1>
+        <a href="produits.html">← Continuer les achats</a>
+
+        <nav>
+	<a href="index.html">Accueil</a>
+	<a href="Proiduits.html">produits</a>
+	<a href="A propos.html">A propos</a>
+	<a href="Contact.html">Contact</a>
+	<a href="Panier.html">panier</a>
+<nav>
+    </header>
+
+    <main>
+        <table id="panier-table">
+            <thead>
+                <tr>
+                    <th>Produit</th>
+                    <th>Prix</th>
+                    <th>Quantité</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            </tbody>
+        </table>
+
+        <div class="panier-total">
+            <h2>Total : <span id="total-general">0</span> $</h2>
+            <button onclick="payer()">Commander</button>
+        </div>
+    </main>
+     <main>
+        <table id="panier-table">
+            <thead>
+                <tr>
+                    <th>Produit</th>
+                    <th>Prix</th>
+                    <th>Quantité</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            </tbody>
+        </table>
+
+        <div class="panier-total">
+            <h2>Total : <span id="total-general">0</span> $</h2>
+            <button onclick="payer()">Commander</button>
+        </div>
+    </main>
+     <main>
+        <table id="panier-table">
+            <thead>
+                <tr>
+                    <th>Produit</th>
+                    <th>Prix</th>
+                    <th>Quantité</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            </tbody>
+        </table>
+
+        <div class="panier-total">
+            <h2>Total : <span id="total-general">0</span> $</h2>
+            <button onclick="payer()">Commander</button>
+        </div>
+    </main>
+     <main>
+        <table id="panier-table">
+            <thead>
+                <tr>
+                    <th>Produit</th>
+                    <th>Prix</th>
+                    <th>Quantité</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            </tbody>
+        </table>
+
+        <div class="panier-total">
+            <h2>Total : <span id="total-general">0</span> $</h2>
+            <button onclick="payer()">Commander</button>
+        </div>
+    </main>
+     <main>
+        <table id="panier-table">
+            <thead>
+                <tr>
+                    <th>Produit</th>
+                    <th>Prix</th>
+                    <th>Quantité</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            </tbody>
+        </table>
+
+        <div class="panier-total">
+            <h2>Total : <span id="total-general">0</span> $</h2>
+            <button onclick="payer()">Commander</button>
+            <button type="submit">Envoyer</button>
+        </div>
+    </main>
+<script>
+	document.getElementById("panier-table").addEventListener("submit", function(event){
+		event.preventDefault();
+
+		alert("commande envoyé avec succès !");
+	});
+</script>
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Contact - DRONNES</title>
+	<link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+<header>
+	<h1>Contactez-nous</h1>
+</header>
+
+<nav>
+	<a href="index.html">Accueil</a>
+	<a href="proiduits.html">Produits</a>
+	<a href="apropos.html">À propos</a>
+	<a href="contact.html">Contact</a>
+	<a href="panier.html">Panier</a>
+</nav>
+
+<section class="info">
+	<p><strong>Email :</strong> lifafujosue8@gmail.com</p>
+	<p><strong>Téléphone :</strong> +243 826626093</p>
+</section>
+
+<section class="form-section">
+	<form id="contactForm">
+
+		<input type="text" id="nom" placeholder="Votre nom" required>
+
+		<input type="email" id="email" placeholder="Votre email" required>
+
+		<textarea id="message" placeholder="Votre message" required></textarea>
+
+		<button type="submit">Envoyer</button>
+
+	</form>
+</section>
+
+<footer>
+	<p>&copy; 2026 DRONNES - Tous droits réservés</p>
+</footer>
+
+<script>
+	document.getElementById("contactForm").addEventListener("submit", function(event){
+		event.preventDefault();
+
+		alert("Message envoyé avec succès !");
+	});
+</script>
+
+</body>
+</html>
